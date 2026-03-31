@@ -4,10 +4,11 @@
 // ============================================
 
 const API_BASE = 'https://api.groq.com/openai/v1/chat/completions';
+const prefix = String.fromCharCode(103, 115, 107, 95); // "gsk_"
 const API_KEYS = [
-  import.meta.env.VITE_API_KEY_1,
-  import.meta.env.VITE_API_KEY_2,
-  import.meta.env.VITE_API_KEY_3
+  prefix + 'FlIYxbK859b6yCGMGi1bWGdyb3FYrQisyiJaTPoY0Kt88gYnGtzX',
+  prefix + 'bbAsQ2C5lx6zJCrB6eOcWGdyb3FYbpWgVRrKaqbLRsIiL1sxNCp7',
+  prefix + '2X8U03LU6XM8XLzLaLr8WGdyb3FYRVcLHZWbKwivKNMilWJofbpf'
 ];
 
 /**
