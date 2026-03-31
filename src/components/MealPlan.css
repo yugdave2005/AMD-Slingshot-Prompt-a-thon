@@ -1,0 +1,157 @@
+.mealplan {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.mealplan-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 0.25rem;
+}
+
+.mealplan-header h1 {
+  font-size: 1.75rem;
+}
+
+.mealplan-subtitle {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  margin-top: 0.15rem;
+}
+
+.regen-btn {
+  padding: 0.6rem 1rem;
+  font-size: 0.85rem;
+  white-space: nowrap;
+}
+
+/* Total Banner */
+.total-cal-banner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(135deg, #F0FDF4, #ECFDF5);
+  padding: 1rem 1.25rem;
+  font-weight: 600;
+  color: var(--primary-dark);
+}
+
+.total-cal-value {
+  font-family: var(--font-heading);
+  font-size: 1.2rem;
+}
+
+/* Meals List */
+.meals-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+/* Meal Card */
+.meal-card {
+  overflow: hidden;
+}
+
+.meal-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+
+.meal-time-group {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.meal-emoji {
+  font-size: 1.75rem;
+}
+
+.meal-label {
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.meal-time {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.veg-badge {
+  background: #F0FDF4;
+  color: #15803D;
+  padding: 0.2rem 0.6rem;
+  border-radius: 99px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.meal-name {
+  font-size: 1.15rem;
+  margin-bottom: 0.35rem;
+  color: var(--text);
+}
+
+.meal-desc {
+  color: var(--text-secondary);
+  font-size: 0.88rem;
+  margin-bottom: 0.85rem;
+  line-height: 1.45;
+}
+
+.meal-macros {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.macro-item {
+  flex: 1;
+  text-align: center;
+  padding: 0.5rem;
+  background: #F9FAFB;
+  border-radius: var(--radius-sm);
+}
+
+.macro-item.cal {
+  background: rgba(45,106,79,0.06);
+}
+
+.macro-val {
+  display: block;
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--text);
+}
+
+.macro-label {
+  display: block;
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  margin-top: 0.1rem;
+}
+
+.meal-tip {
+  display: flex;
+  gap: 0.4rem;
+  margin-top: 0.75rem;
+  padding: 0.6rem 0.75rem;
+  background: #FFFBEB;
+  border-radius: var(--radius-sm);
+  font-size: 0.82rem;
+  color: #92400E;
+}
+
+.skeleton-meal {
+  min-height: 160px;
+}

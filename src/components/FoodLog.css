@@ -1,0 +1,177 @@
+.foodlog {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.foodlog h1 {
+  font-size: 1.75rem;
+}
+
+.foodlog-subtitle {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  margin-top: -0.5rem;
+  margin-bottom: 0.25rem;
+}
+
+/* Form */
+.foodlog-form {
+  padding: 1rem 1.25rem;
+}
+
+.foodlog-input-row {
+  display: flex;
+  gap: 0.65rem;
+}
+
+.foodlog-input-row .input-field {
+  flex: 1;
+}
+
+.analyze-btn {
+  white-space: nowrap;
+  padding: 0.75rem 1.25rem;
+}
+
+.analyze-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Macros Overview */
+.macros-overview h3 {
+  font-size: 1rem;
+  margin-bottom: 0.25rem;
+}
+
+.foodlog-total-cal {
+  font-family: var(--font-heading);
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 1rem;
+}
+
+.foodlog-rings {
+  display: flex;
+  justify-content: space-around;
+}
+
+/* Food Entries */
+.food-entries {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.food-entry {
+  padding: 1.25rem;
+}
+
+.food-entry-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+
+.food-entry-emoji {
+  font-size: 1.25rem;
+  margin-right: 0.4rem;
+}
+
+.food-entry-name {
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.food-entry-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.food-entry-time {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.food-entry-remove {
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  padding: 0.15rem 0.4rem;
+  border-radius: 4px;
+}
+
+.food-entry-remove:hover {
+  color: var(--danger);
+  background: #FEF2F2;
+}
+
+.food-entry-macros {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.food-entry-score {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin-bottom: 0.5rem;
+}
+
+.health-score-bar {
+  flex: 1;
+  height: 6px;
+  background: #E5E7EB;
+  border-radius: 99px;
+  overflow: hidden;
+}
+
+.health-score-fill {
+  height: 100%;
+  border-radius: 99px;
+  transition: width 0.5s ease;
+}
+
+.health-score-label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  white-space: nowrap;
+}
+
+.food-entry-insight {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  background: #F0FDF4;
+  padding: 0.5rem 0.75rem;
+  border-radius: var(--radius-sm);
+}
+
+/* Empty State */
+.foodlog-empty {
+  text-align: center;
+  padding: 3rem 1rem;
+  color: var(--text-muted);
+}
+
+.empty-icon {
+  font-size: 3rem;
+  display: block;
+  margin-bottom: 0.75rem;
+  opacity: 0.5;
+}
+
+.analyze-skeleton {
+  min-height: 120px;
+}
+
+@media (max-width: 480px) {
+  .foodlog-input-row {
+    flex-direction: column;
+  }
+}
